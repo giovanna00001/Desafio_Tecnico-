@@ -1,17 +1,17 @@
 # Course Management — Teste Prático XPTO Tecnologia
 
-Desenvolvido por **SEU NOME AQUI**
+Desenvolvido por **Giovanna Souza de Assis**
 
 Sistema de gerenciamento de cursos online (cursos → módulos → conteúdos, com usuários).
 
 **Stack:** Node.js + Express · React (Vite) · PostgreSQL · Knex (migrations/seeds) · Docker · Swagger/OpenAPI · Postman
 
-## 1. Colocar seu nome
+## 1. Giovanna Souza de Assis
 
 ```bash
-./set-name.sh "Seu Nome Completo"
+
 ```
-Substitui o texto `SEU NOME AQUI` em todo o projeto (rodapé do site, Swagger, Postman, package.json e este README).
+Substitui o texto `Giovanna Souza de Assis` em todo o projeto (rodapé do site, Swagger, Postman, package.json e este README).
 
 ## 2. Rodar com Docker (recomendado)
 
